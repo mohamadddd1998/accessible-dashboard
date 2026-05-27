@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+@import "./shared/assets/fonts/font.css";
+
+@theme {
+  --font-YekanBakh: YekanBakh;
+}
+
+body {
+  @apply font-YekanBakh bg-gray-50
+}
